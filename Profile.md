@@ -2,7 +2,7 @@
 
 🚀 **Cloud & AI Enthusiast | Technical Support Engineer | Developer**  
 
-I’m a **Technical Support Engineer** with 5+ years of experience in **cloud computing**, **software development**, and **AI/ML solutions**.  
+I’m a **Technical Support Engineer** with 7+ years of experience in **cloud computing**, **software development**, and **AI/ML solutions**.  
 I’m passionate about building intelligent systems, automating workflows, and optimizing performance in production environments.
 
 ---
